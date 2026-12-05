@@ -105,3 +105,9 @@ $globalwits-ai-tradedata-search 查询最近3个月磷霉素钠无菌原料的�
 由 [jedliuai](https://github.com/jedliuai) 持续维护。
 
 <sub><strong>English overview:</strong> A Codex skill for authenticated Globalwits GTIS trade-data search, customs and import-export research, multilingual product screening, price normalization, and auditable Excel delivery through Microsoft Edge.</sub>
+
+---
+
+<!-- jedliuai-footer -->
+由 [Jed杰德](https://jedliuai.com/) 维护 · 用 AI 重构工作、生活与创作。<br />
+更多我用 AI 做的工具和教程：[jedliuai.com](https://jedliuai.com/)
